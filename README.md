@@ -13,4 +13,4 @@ Dữ liệu trong các bản công cụ thu nhỏ là giả lập, không lấy 
 
 Nội dung, ảnh và CV: © 2026 Vương Tuấn Kiên.
 
-Phông chữ Source Serif 4, Hanken Grotesk và JetBrains Mono dùng theo SIL Open Font License 1.1, đã cắt bớt ký tự và đổi tên. Giấy phép nằm trong `FONTS-LICENSE.txt`.
+Phông chữ Source Serif 4, Hanken Grotesk và JetBrains Mono dùng theo SIL Open Font License 1.1, đã cắt bớt ký tự và đổi tên. Giấy phép nằm trong `fonts/OFL.txt`.
