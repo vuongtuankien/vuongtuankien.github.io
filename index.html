@@ -864,7 +864,7 @@ function makePlain(canvas) {
   }
   function clouds(w, X, Y, k) { // the two places nearest to the view melt into each other
     if (Y(-2.4) > canvas.height) return; const near = w.map((v, i) => [v, i]).sort((a, b) => b[0] - a[0]).slice(0, 2).filter(q => q[0] > .02);
-    for (let u = -84; u < 90; u += 44) if (X(u + 44) > 0 && X(u) < canvas.width) near.forEach(([v, i], n) => { const p = bank(i, u); if (!p) return; out.globalAlpha = n ? v / (v + near[0][0]) : 1; out.drawImage(p, X(u), Y(-2.4), 44 * k + .6, 13 * k); });
+    for (let u = -84; u < 90; u += 44) if (X(u + 44) > 0 && X(u) < canvas.width) near.forEach(([v, i], n) => { const p = bank(i, u); if (!p) return; const a = Math.round(X(u)); out.globalAlpha = n ? v / (v + near[0][0]) : 1; out.drawImage(p, a, Y(-2.4), Math.round(X(u + 44)) - a, 13 * k); });
   }
   function banner(X, Y, k) { // the flag on the tower at Lung Cu, standing still
     if (!D.at.flag) return; const [u, v] = flatten(...D.at.flag), w = 1.62, h = 1.08, at = (q, y) => [X(u + q * w), Y(v - y + .07 * q * Math.sin(q * 6.3 - .4))]; if (X(u + w) < 0 || X(u) > canvas.width) return;
